@@ -1,6 +1,6 @@
-a8fc38b3dc0bcc7cebc7214c4adf1473 *DESCRIPTION
+d2298f9b75950207ec96cd406ece892f *DESCRIPTION
 cbabea2083db1bf9103e2eef59ec12bc *NAMESPACE
-7f0e623aca25ddd71e04fbea951a2d44 *NEWS.md
+a7299c2f310f51283afbe31f166316f3 *NEWS.md
 78fcb262644d48cb38fad612632cde89 *R/AllClass.R
 d32a703d3670d087ff87644cc7eea237 *R/AllGetSet.R
 0f93d6d50c9035b332f0034a77d21ca9 *R/PAMpalSettings.R
@@ -28,7 +28,7 @@ adaee55567f961d1c0bc06e071cf4470 *R/export_banter.R
 e165253b1cef8112eef6559742570199 *R/filter.R
 205c44726c0b488f3748e18e986ba2c2 *R/filterEchoDepths.R
 a5099f83408ed4dcabe9509571526678 *R/getBinaryData.R
-d743bfafb87191f84f55042218d5230e *R/getClipData.R
+d40f4f107e975f0a67ea4fc71d731eaa *R/getClipData.R
 1c17a16883501c998fe5e8ac04f88c9e *R/getDetectorData.R
 0e1c56e3690dcaa285842516b59f72ec *R/getWarnings.R
 5d84e1a77497128c9230e52aa251bcc2 *R/loadPamguardXML.R
@@ -38,7 +38,7 @@ d3e0817a3fe66e9bf11cef11527bba30 *R/matchEnvData.R
 a45f7b0b728acacc7dfa1afdca2fbe37 *R/plotDataExplorer.R
 97e0b1308fc6e1c0de3e2a4bb962bb28 *R/plotGram.R
 fe811b19fa0df576980f897b1a9f7ad0 *R/plotWaveform.R
-4d87ee23c17802861bd1eeb16fbd3e01 *R/processPgDetections.R
+73729e9b85dddc997e548e20de693230 *R/processPgDetections.R
 76f9e9e63732457ca4845c088ad99fa2 *R/removeBinaries.R
 5014c9f4cfa42366b90d9d151c434eb1 *R/removeCalibration.R
 bbd2692beb76ff5378941579a543fd2a *R/removeDatabase.R
@@ -57,10 +57,10 @@ fedf0404719babfde24de31a41414e89 *R/standardClickCalcs.R
 6fc5d63cb91362cd392f89626dbb71d1 *R/updatePamObject.R
 fed53e39a8ce16158029c93178175385 *R/utils.R
 b27662968707833392ff7a486d488f53 *R/wavUtils.R
-f15cdcb6c1cd8f1d5f591bc4799dd4a1 *R/writeEventClips.R
+95e2a51b34ecb03803a1ae0c0679d12c *R/writeEventClips.R
 fd671cdfff6fda0286a4e5a5d2a21e9a *R/writeWignerData.R
 3ea5a99dd1738fabd75911d93a6c7bca *R/zzz.R
-db0637467ce01ba453d0c272bbd3a885 *README.md
+fa8bf147a9ce20507c1bc9a116ff0882 *README.md
 ab031c8398779b9663b2ce57c4903647 *data/exStudy.rda
 05ccb6aef41d9dc01080884fda96c869 *data/testCeps.rda
 226601da03c13ffddb42612776c9d436 *data/testClick.rda
@@ -145,6 +145,6 @@ dcad91ff7b25e58ae891f9a100d3a381 *man/writeWignerData.Rd
 46db40d3832da183659110b571fbde6c *tests/testthat/test-accessors.R
 fcc826c9986070b6544e7663ea67fecf *tests/testthat/test-paramCalcs.R
 8997938dad20652fb669085dcc5ea496 *tests/testthat/test-pps.R
-5e97610b2a57527443447af55f1853ca *tests/testthat/test-processPps.R
+c8ffe6ea08f792de8374be833552ac36 *tests/testthat/test-processPps.R
 03410cfadccc6359064dc7c81c16f2f5 *tests/testthat/test-utils.R
 87c1b1a99303732c4e8edb86bc62b1da *tests/testthat/test-workStudy.R

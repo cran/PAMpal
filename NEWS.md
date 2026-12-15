@@ -1,3 +1,14 @@
+## PAMpal 1.6.3
+
+- Updates for `processPgDetections(mode='db')` to work with PGv2.03 updates
+to click table naming scheme
+
+- Fixing CRAN check problems
+
+## PAMpal 1.6.2
+
+- `writeEventClips` `rerun` option no longer crashes if no wav files are present
+
 ## PAMpal 1.6.1
 
 - Updating `writeEventClips` to do multiple write attempts on file and also
